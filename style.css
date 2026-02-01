@@ -1,0 +1,330 @@
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+
+}
+
+body {
+    background-color: rgb(218, 218, 245);
+}
+
+:root {
+    --main-color: #007bff;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+
+
+}
+
+nav {
+    display: flex;
+
+}
+
+.main {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+
+
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    gap: 15px;
+}
+
+main>div {
+    width: 50%;
+}
+
+.main li a {
+    text-decoration: none;
+}
+
+h2 {
+    font-size: 60px;
+}
+
+p {
+    font-size: 20px;
+}
+
+h1,
+h2,
+.main li:first-child a {
+    color: var(--main-color);
+}
+
+.main li:hover a {
+    color: var(--main-color);
+}
+
+.main li:first-child a {
+    color: var(--main-color);
+}
+
+.us {
+    padding: 10px;
+    background-color: rgb(228, 153, 14);
+    color: antiquewhite;
+    width: 25%;
+}
+
+
+header,
+main {
+    background-color: #b2cfee;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+
+    gap: 10px;
+
+
+
+
+}
+
+.con {
+    margin: 15px 0px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 300px;
+    height: 200px;
+    background-color: beige;
+    position: relative;
+    top: -50px;
+    gap: 20px;
+
+}
+
+.carde {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 300px;
+    height: 200px;
+    background-color: beige;
+    gap: 20px;
+
+    background-color: rgb(180, 59, 29);
+    position: relative;
+    top: -50px;
+}
+
+.s1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    gap: 20px;
+}
+
+.ss1 {
+    margin: 20px 0;
+}
+
+.about {
+    width: 500px;
+    height: 300px;
+}
+
+.read {
+    background-color: var(--main-color);
+    color: beige;
+    padding: 10px;
+    width: 25%;
+}
+
+.s2 {
+    display: flex;
+    align-items: center;
+    background-color: #b2cfee;
+    padding: 10px;
+
+}
+
+.s2 div p {
+    padding: 20px;
+}
+
+.cont {
+    background-color: rgb(228, 153, 14);
+    color: beige;
+    padding: 10px;
+    width: 25%;
+}
+
+.s3 {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+.parts {
+    display: flex;
+}
+
+.block {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+}
+
+.part {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 300px;
+    height: 200px;
+    padding: 20px;
+    gap: 15px;
+
+
+    background-color: beige;
+    border: 1px solid bisque;
+
+}
+
+.Electrical {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 300px;
+    height: 200px;
+    padding: 20px;
+    gap: 15px;
+    border: 1px solid bisque;
+    background-color: rgb(180, 59, 29);
+
+}
+
+.mmore {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+
+    background-color: var(--main-color);
+    color: beige;
+    padding: 10px;
+    width: 10%;
+
+
+}
+
+.s4 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.f {
+    display: flex;
+    justify-content: center;
+    height: 60px;
+    width: 100%;
+    background-color: blue;
+
+
+}
+
+.copy {
+    padding: 20px;
+    color: bisque;
+}
+
+.mmore:hover {
+    background-color:#007bff5b;
+}
+
+.mmmore:hover {
+    background-color:#007bff5b;
+}
+
+.cont:hover {
+    background-color: rgba(228, 153, 14, 0.473);
+
+}
+
+.us:hover {
+    background-color: rgba(228, 153, 14, 0.438);
+
+}
+
+.part:hover {
+    background-color: rgb(180, 59, 29);
+
+}
+
+.card:hover {
+    background-color: rgb(180, 59, 29);
+
+}
+
+.mmmore {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+
+    background-color: var(--main-color);
+    color: beige;
+    padding: 10px;
+    width: 60%;
+}
+
+form {
+    padding: 10px;
+}
+
+form input {
+    width: 150%;
+    padding: 10px;
+}
+
+.mas {
+    padding: 30px 9px;
+}
+
+iframe {
+    padding: 20px;
+}
+
+.form {
+    padding: 20px;
+}
